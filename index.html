@@ -16,40 +16,180 @@ article[id] > h2, .operations-grid article[id] > h3 {
 @media print {
   article[id] > h2, .operations-grid article[id] > h3 {position:static;padding:0}
 }
-</style></head><body><main><header><p class="muted">Anthony Collito</p><h1>Customer Operations &amp; Technology Portfolio</h1><p>I lead customer operations, software rollouts, and service recovery. In hospitality and vacation rentals, I’ve migrated platforms, trained teams on new tools, built digital guest experiences, and used customer feedback to improve daily operations.</p><a class="download" href="./Anthony_Collito_Hospitality_Technology_Portfolio.pdf" download>Download PDF</a> <a class="download" href="#contact">Contact</a></header><h2 class="section-title" id="featured-title">Property case studies</h2><nav class="hotels" aria-labelledby="featured-title"><figure><a href="#xv"><img src="./xv-beacon.jpg" alt="XV Beacon entrance with illuminated XV signage"><strong>XV Beacon</strong><span>Boston, MA · ALICE implementation</span></a><figcaption>Photo: <a href="https://fourhundredsociety.com/august-2024/the-art-of-discretion-at-xv-beacon">Four Hundred Society</a></figcaption></figure><figure><a href="#compass"><img src="./palmetto-hotel.jpg" alt="Brick entrance with The Palmetto Hotel sign"><strong>The Palmetto Hotel</strong><span>Charleston, SC · Palmetto Compass</span></a><figcaption>Photo: <a href="https://www.meetcharleston.com/listing/the-palmetto-hotel/32754/">Meet Charleston</a></figcaption></figure><figure><a href="#stay"><img src="./hampton-inn.jpg" alt="Hampton Inn Charleston-Historic District exterior and courtyard"><strong>Hampton Inn Charleston-Historic District</strong><span>Charleston, SC and Key West, FL · PEP rollout and Stay Experience</span></a><figcaption>Photo: <a href="https://www.booking.com/hotel/us/hampton-inn-charleston-historic-district.html">Booking.com property listing</a></figcaption></figure><figure><a href="#scenic-stays"><img src="https://images.vrmgr.com/PANHANDLE/1696/tnj4nle51yz.jpg" alt="SunDestin Beach Resort exterior in Destin, Florida"><strong>Scenic Stays · SunDestin Beach Resort</strong><span>Destin, FL · Resort operations and digital guest tools</span></a><figcaption>Photo: <a href="https://www.panhandlegetaways.com/vacation-rentals/sundestin-806">Panhandle Getaways</a></figcaption></figure></nav><article id="xv"><h2>XV Beacon</h2><p class="muted">Leading the ALICE rollout at a 64-room boutique hotel</p><div class="result"><strong>Two ALICE features shipped within six months</strong><p>ALICE added shipping and receiving and lost and found after I recommended them.</p></div><p class="flow" aria-label="Workflow">Migrate requests → Coach the desk → Share product feedback</p><h3>The challenge</h3><p>In 2017, XV Beacon leadership chose ALICE on the recommendation of Forbes Travel Guide. As head concierge, I owned the rollout for a team with established routines in GoConcierge.</p><h3>The rollout</h3><p>Without an API connection between the platforms, I migrated every concierge request by hand. I kept printed copies at the desk until each request date passed so staff could check existing commitments. I handled configuration and coached the team on three everyday tasks: entering ticket requests, sending itineraries, and adding our own local recommendations.</p><h3>Product feedback</h3><p>At ALICE headquarters, I also recommended involving hotel operators and concierges in product testing. ALICE formed a concierge board the following year.</p><h3>Result</h3><p>Tracking house-car trips in ALICE Logbook made monthly audits less time-consuming. The configuration and workflows were still in use years later.</p><p><a href="https://www.hotel-online.com/news/why-bostons-best-hotel-decided-to-give-their-staff-an-upgrade">Published coverage: Hotel Online, December 2017 ↗</a></p></article><article id="compass"><h2>Palmetto Compass</h2><p class="muted">Redesigning prearrival service at a 45-room boutique hotel</p>
-<p><a class="download" href="https://tinyurl.com/Palmetto-Compass">Preview the full Palmetto Compass</a></p><div class="result"><strong>Digital concierge prototype</strong><p>The guide and request form are available to preview. Hotel rollout is pending security and data review.</p></div><p class="flow" aria-label="Workflow">Collect arrival times → Update reservations → Prioritize room turns</p><h3>The challenge</h3><p>The hotel had no formal prearrival process or budget for a dedicated concierge. Guests planning milestone stays often asked for arrangements at check-in, leaving little time to coordinate.</p><h3>Prearrival messaging</h3><p>I automated Booking.com and Expedia messages asking for a mobile number and ETA one week before arrival. I also introduced an email clarifying benefits for American Express The Hotel Collection guests.</p><h3>Messaging results</h3><p>I estimate that 25–40% of guests contacted through the automated messages reply, and every reply includes an ETA. I record ETAs in reservations. The desk uses them daily to prioritize early-arrival room turns and allocate slower turns or late checkouts to later arrivals.</p><p>Guests often mention anniversaries, birthdays, and other milestones in their replies. I add those details to the reservation so the front desk can arrange an amenity before arrival. That helps the team recognize more special occasions and supports better guest satisfaction scores.</p><h3>Concierge portal</h3><p>I built a portal for flowers, spa appointments, and walking tours. The planned floral workflow routes requests to the florist and hotel, supports vendor approval and guest confirmation, and uses room charges with monthly house-account settlement. The portal is a prototype pending security and data review. The floral workflow still needs end-to-end testing.</p><p><a href="https://palmetto-compass.anthonycollito.workers.dev/request">Preview the Concierge Portal ↗</a></p><div class="gallery"><figure><a href="./palmetto-concierge-services.jpg"><img loading="lazy" src="./palmetto-concierge-services.jpg" alt="Guest-facing service choices"></a><figcaption>Guest-facing service choices</figcaption></figure><figure><a href="./palmetto-floral-request.jpg"><img loading="lazy" src="./palmetto-floral-request.jpg" alt="Floral request preferences"></a><figcaption>Floral request preferences</figcaption></figure></div>
+
+.case-block {
+  margin-top: 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+}
+.case-block > h3 {
+  margin: 0;
+  padding: .65rem clamp(.85rem, 2.4vw, 1.35rem);
+  border-radius: .6rem .6rem 0 0;
+  border-bottom: 1px solid var(--line);
+  box-shadow: inset 4px 0 var(--accent);
+  background: linear-gradient(100deg, #e3efe9, #f3f8f5);
+  color: var(--accent);
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  line-height: 1.3;
+}
+.case-block-content {padding: .75rem clamp(.85rem, 2.4vw, 1.35rem)}
+.case-block-content > :first-child {margin-top: 0}
+.case-block-content > :last-child {margin-bottom: 0}
+@media print {
+  .case-block > h3 {background: none; box-shadow: none; break-after: avoid}
+}
+</style></head><body><main><header><p class="muted">Anthony Collito</p><h1>Customer Operations &amp; Technology Portfolio</h1><p>I lead customer operations, software rollouts, and service recovery. In hospitality and vacation rentals, I’ve migrated platforms, trained teams on new tools, built digital guest experiences, and used customer feedback to improve daily operations.</p><a class="download" href="./Anthony_Collito_Hospitality_Technology_Portfolio.pdf" download>Download PDF</a> <a class="download" href="#contact">Contact</a></header><h2 class="section-title" id="featured-title">Property case studies</h2><nav class="hotels" aria-labelledby="featured-title"><figure><a href="#xv"><img src="./xv-beacon.jpg" alt="XV Beacon entrance with illuminated XV signage"><strong>XV Beacon</strong><span>Boston, MA · ALICE implementation</span></a><figcaption>Photo: <a href="https://fourhundredsociety.com/august-2024/the-art-of-discretion-at-xv-beacon">Four Hundred Society</a></figcaption></figure><figure><a href="#compass"><img src="./palmetto-hotel.jpg" alt="Brick entrance with The Palmetto Hotel sign"><strong>The Palmetto Hotel</strong><span>Charleston, SC · Palmetto Compass</span></a><figcaption>Photo: <a href="https://www.meetcharleston.com/listing/the-palmetto-hotel/32754/">Meet Charleston</a></figcaption></figure><figure><a href="#stay"><img src="./hampton-inn.jpg" alt="Hampton Inn Charleston-Historic District exterior and courtyard"><strong>Hampton Inn Charleston-Historic District</strong><span>Charleston, SC and Key West, FL · PEP rollout and Stay Experience</span></a><figcaption>Photo: <a href="https://www.booking.com/hotel/us/hampton-inn-charleston-historic-district.html">Booking.com property listing</a></figcaption></figure><figure><a href="#scenic-stays"><img src="https://images.vrmgr.com/PANHANDLE/1696/tnj4nle51yz.jpg" alt="SunDestin Beach Resort exterior in Destin, Florida"><strong>Scenic Stays · SunDestin Beach Resort</strong><span>Destin, FL · Resort operations and digital guest tools</span></a><figcaption>Photo: <a href="https://www.panhandlegetaways.com/vacation-rentals/sundestin-806">Panhandle Getaways</a></figcaption></figure></nav><article id="xv"><h2>XV Beacon</h2><p class="muted">Leading the ALICE rollout at a 64-room boutique hotel</p><div class="result"><strong>Two ALICE features shipped within six months</strong><p>ALICE added shipping and receiving and lost and found after I recommended them.</p></div><p class="flow" aria-label="Workflow">Migrate requests → Coach the desk → Share product feedback</p>
+<section class="case-block">
+<h3>The challenge</h3>
+<div class="case-block-content">
+<p>In 2017, XV Beacon leadership chose ALICE on the recommendation of Forbes Travel Guide. As head concierge, I owned the rollout for a team with established routines in GoConcierge.</p>
+</div>
+</section>
+<section class="case-block">
+<h3>Migrating to ALICE</h3>
+<div class="case-block-content">
+<p>Without an API connection between the platforms, I migrated every concierge request by hand. I kept printed copies at the desk until each request date passed so staff could check existing commitments. I handled configuration and coached the team on three everyday tasks: entering ticket requests, sending itineraries, and adding our own local recommendations.</p>
+</div>
+</section>
+<section class="case-block">
+<h3>Working with the vendor</h3>
+<div class="case-block-content">
+<p>At ALICE headquarters, I also recommended involving hotel operators and concierges in product testing. ALICE formed a concierge board the following year.</p>
+</div>
+</section>
+<section class="case-block">
+<h3>Results and adoption</h3>
+<div class="case-block-content">
+<p>Tracking house-car trips in ALICE Logbook made monthly audits less time-consuming. The configuration and workflows were still in use years later.</p><p><a href="https://www.hotel-online.com/news/why-bostons-best-hotel-decided-to-give-their-staff-an-upgrade">Published coverage: Hotel Online, December 2017 ↗</a></p>
+</div>
+</section>
+</article><article id="compass"><h2>Palmetto Compass</h2><p class="muted">Redesigning prearrival service at a 45-room boutique hotel</p>
+<p><a class="download" href="https://tinyurl.com/Palmetto-Compass">Preview the full Palmetto Compass</a></p><div class="result"><strong>Digital concierge prototype</strong><p>The guide and request form are available to preview. Hotel rollout is pending security and data review.</p></div><p class="flow" aria-label="Workflow">Collect arrival times → Update reservations → Prioritize room turns</p>
+<section class="case-block">
+<h3>The challenge</h3>
+<div class="case-block-content">
+<p>The hotel had no formal prearrival process or budget for a dedicated concierge. Guests planning milestone stays often asked for arrangements at check-in, leaving little time to coordinate.</p>
+</div>
+</section>
+<section class="case-block">
+<h3>Automating prearrival messages</h3>
+<div class="case-block-content">
+<p>I automated Booking.com and Expedia messages asking for a mobile number and ETA one week before arrival. I also introduced an email clarifying benefits for American Express The Hotel Collection guests.</p>
+</div>
+</section>
+<section class="case-block">
+<h3>Measuring guest replies</h3>
+<div class="case-block-content">
+<p>I estimate that 25–40% of guests contacted through the automated messages reply, and every reply includes an ETA. I record ETAs in reservations. The desk uses them daily to prioritize early-arrival room turns and allocate slower turns or late checkouts to later arrivals.</p><p>Guests often mention anniversaries, birthdays, and other milestones in their replies. I add those details to the reservation so the front desk can arrange an amenity before arrival. That helps the team recognize more special occasions and supports better guest satisfaction scores.</p>
+</div>
+</section>
+<section class="case-block">
+<h3>Building the concierge portal</h3>
+<div class="case-block-content">
+<p>I built a portal for flowers, spa appointments, and walking tours. The planned floral workflow routes requests to the florist and hotel, supports vendor approval and guest confirmation, and uses room charges with monthly house-account settlement. The portal is a prototype pending security and data review. The floral workflow still needs end-to-end testing.</p><p><a href="https://palmetto-compass.anthonycollito.workers.dev/request">Preview the Concierge Portal ↗</a></p><div class="gallery"><figure><a href="./palmetto-concierge-services.jpg"><img loading="lazy" src="./palmetto-concierge-services.jpg" alt="Guest-facing service choices"></a><figcaption>Guest-facing service choices</figcaption></figure><figure><a href="./palmetto-floral-request.jpg"><img loading="lazy" src="./palmetto-floral-request.jpg" alt="Floral request preferences"></a><figcaption>Floral request preferences</figcaption></figure></div>
+</div>
+</section>
 </article>
 <article id="down-the-cape">
 <h2>Down the Cape Concierge and the New England Travel App</h2>
 <div class="result"><strong>59,394 email sends across tracked campaigns</strong><p>The combined campaign report showed a 54.96% open rate, a 6.39% click rate, and 1,813 website sessions.</p></div>
 <p>I started Down the Cape Concierge to help families, many from Los Angeles, book Cape Cod rentals and plan their stays. Guests paid me a 3% service fee on the rental. I arranged groceries, boat tours, and other services and stayed available throughout the trip. When caterers were booked, I delivered fully cooked clambakes to the rentals myself.</p>
-<h3>From concierge service to digital marketing</h3>
+
+<section class="case-block">
+<h3>Shifting to digital marketing</h3>
+<div class="case-block-content">
 <p>A 2018 seminar I organized for Cape Cod rental brokers showed me how much they needed local recommendations to share with guests. When COVID disrupted my concierge business, I shifted toward digital marketing. I built a weekly arrival newsletter featuring local events and services such as clambake delivery and baby equipment rentals. Dozens of brokers shared it, and I used email engagement to decide what to feature next.</p>
-<h3>Working with New England Vacation Rentals</h3>
+</div>
+</section>
+<section class="case-block">
+<h3>Partnering with New England Vacation Rentals</h3>
+<div class="case-block-content">
 <p>New England Vacation Rentals approached me in 2021 and became an exclusive partner in summer 2022. In its arrival emails, I promoted a local baby furniture rental rep using a referral code that gave guests a discount and earned my business a share of sales. The rep ranked among her company’s top sellers that summer.</p>
-<h3>Building the app and testing the sales model</h3>
+</div>
+</section>
+<section class="case-block">
+<h3>Building the app and testing pricing</h3>
+<div class="case-block-content">
 <p>As part of the partnership, New England Vacation Rentals asked me to improve and monetize its Happy Stays app. I found it hard to configure, and it lacked support for photo carousels, video, and engagement tracking. I built my own digital guestbook with property information, local recommendations, guest chat, and concierge services. It grew into the New England Travel App.</p>
 <p>About 20 rental owners paid for the guest-app package, and more than 50 businesses signed up for the travel app. I hired sales managers for Cape Cod and for Maine and New Hampshire. Pricing was too low to sustain the sales effort without recurring fees, and many businesses operated only six to nine months a year. Today I’d price the offer around their operating season.</p>
+</div>
+</section>
 </article><article id="stay"><h2>Hilton PEP rollout and Stay Experience</h2>
 <p class="muted">Hampton Inn Charleston Historic · Hilton Key West Resort and Marina</p>
 <p class="flow" aria-label="Rollout workflow">Partner with Hilton leaders → Roll out PEP → Onboard resort teams</p>
-<h3>PEP rollout and beta collaboration</h3>
+
+<section class="case-block">
+<h3>Piloting and rolling out PEP</h3>
+<div class="case-block-content">
 <p>I helped lead the rollout of Hilton’s PEP property management system at Hampton Inn Charleston Historic and worked with Hilton leaders on a beta program. I tested Direct Billing. My front desk manager and I spent weeks working with IT to troubleshoot rate codes and other issues that could affect the front desk or sales.</p>
 <p>Some vendor records migrated incorrectly or were missing, so I had to go back and forth between the old and new systems to retrieve the information. I took a lesson from that: inventory the vendor records before cutover so the team can verify what transferred.</p>
-<h3>On-site onboarding for the Key West conversion</h3>
+</div>
+</section>
+<section class="case-block">
+<h3>Onboarding the Key West team</h3>
+<div class="case-block-content">
 <p>I traveled to Key West to support the conversion of the independent Oceans Edge resort to Hilton Key West Resort and Marina. I helped onboard the assistant general manager, front office, and housekeeping teams on Hilton systems and operating procedures, including PEP. I worked alongside housekeeping leaders to run the department for two days. Before I left, the front office manager could allocate rooms independently, and the housekeeping manager could create daily room attendant boards and update room types in PEP.</p>
-<h3>Stay Experience analytics</h3>
-<p>I also led the property’s work to turn Hilton guest feedback into room-level fixes.</p><div class="result"><strong>25 → fewer than 10</strong><p>Rooms flagged red from start to end of 2025.</p></div><p class="flow" aria-label="Workflow">Flag rooms → Inspect and fix → Track guest scores</p><h3>The challenge</h3><p>At Hampton Inn Charleston Historic, I wanted staff to know what to fix and leadership to see what we were already doing about negative trends.</p><h3>The approach</h3><p>I reorganized Hilton Stay Experience data for staff coaching and sent a weekly summary to my AVP. The room health tracker averaged four KPIs: share of 4- and 5-star overall ratings, problem incidence, room quality, and overall cleanliness. A score of 60 or below flagged a room red.</p><h3>How we used it</h3><p>I inspected flagged rooms, logged what I found, and worked with housekeeping and maintenance to address issues. I tracked guest scores for the next few months. When reviews repeatedly mentioned carpet stains, I introduced a carpet-cleaning schedule. Room condition scores improved after the schedule began. By the time trends came up on AVP calls, I could explain what we had found and what work was underway.</p><h3>KPI ownership and guest support</h3><p>I owned the property's KPIs for this work and managed guest-facing content for text messaging, Digital Key, and the Hilton app. I also turned recurring HVAC questions into <a href="#hampton-guest-support">Kipsu-ready guest instructions</a> and brought department-level performance into daily view with <a href="#hampton-scoreboards">department bulletin boards</a>.</p><h3>Results and team adoption</h3><p>At Hampton Inn Charleston Historic, we reached a 91.5% year-to-date service quality benchmark and improved the Stay Score by 3 points year over year.</p><p>I was selected to facilitate Stay Experience training and mentor front desk leaders. I developed training for Hilton’s Winter 2026 Customer Promise Summit for teams from 25 hotels across the country. The training covered guest messaging, Digital Key, service recovery, and how to use Stay Experience reporting and the Room Health Tracker to prioritize recurring guest issues. Other hotels adopted the room-tracking approach and shared improvements they observed.</p></article><article id="scenic-stays">
+</div>
+</section>
+<section class="case-block">
+<h3>Using Stay Experience analytics</h3>
+<div class="case-block-content">
+<p>I also led the property’s work to turn Hilton guest feedback into room-level fixes.</p><div class="result"><strong>25 → fewer than 10</strong><p>Rooms flagged red from start to end of 2025.</p></div><p class="flow" aria-label="Workflow">Flag rooms → Inspect and fix → Track guest scores</p>
+</div>
+</section>
+<section class="case-block">
+<h3>The challenge</h3>
+<div class="case-block-content">
+<p>At Hampton Inn Charleston Historic, I wanted staff to know what to fix and leadership to see what we were already doing about negative trends.</p>
+</div>
+</section>
+<section class="case-block">
+<h3>Building the Room Health Tracker</h3>
+<div class="case-block-content">
+<p>I reorganized Hilton Stay Experience data for staff coaching and sent a weekly summary to my AVP. The room health tracker averaged four KPIs: share of 4- and 5-star overall ratings, problem incidence, room quality, and overall cleanliness. A score of 60 or below flagged a room red.</p>
+</div>
+</section>
+<section class="case-block">
+<h3>Acting on guest feedback</h3>
+<div class="case-block-content">
+<p>I inspected flagged rooms, logged what I found, and worked with housekeeping and maintenance to address issues. I tracked guest scores for the next few months. When reviews repeatedly mentioned carpet stains, I introduced a carpet-cleaning schedule. Room condition scores improved after the schedule began. By the time trends came up on AVP calls, I could explain what we had found and what work was underway.</p>
+</div>
+</section>
+<section class="case-block">
+<h3>Managing KPIs and guest support</h3>
+<div class="case-block-content">
+<p>I owned the property's KPIs for this work and managed guest-facing content for text messaging, Digital Key, and the Hilton app. I also turned recurring HVAC questions into <a href="#hampton-guest-support">Kipsu-ready guest instructions</a> and brought department-level performance into daily view with <a href="#hampton-scoreboards">department bulletin boards</a>.</p>
+</div>
+</section>
+<section class="case-block">
+<h3>Results and adoption</h3>
+<div class="case-block-content">
+<p>At Hampton Inn Charleston Historic, we reached a 91.5% year-to-date service quality benchmark and improved the Stay Score by 3 points year over year.</p><p>I was selected to facilitate Stay Experience training and mentor front desk leaders. I developed training for Hilton’s Winter 2026 Customer Promise Summit for teams from 25 hotels across the country. The training covered guest messaging, Digital Key, service recovery, and how to use Stay Experience reporting and the Room Health Tracker to prioritize recurring guest issues. Other hotels adopted the room-tracking approach and shared improvements they observed.</p>
+</div>
+</section>
+</article><article id="scenic-stays">
 <h2>Scenic Stays · SunDestin Beach Resort</h2>
 <p class="muted">Assistant General Manager · Destin, FL · May 2023–August 2024</p>
 <div class="result"><strong>20-person remote reservations team</strong><p>I coordinated with remote reservations and the HOA while overseeing guest and owner operations across 175 vacation rental units during a $24M renovation.</p></div>
-<h3>SunDestin Area Map</h3>
+
+<section class="case-block">
+<h3>Building the SunDestin Area Map</h3>
+<div class="case-block-content">
 <p>I replaced the front desk’s paper recommendation lists with an interactive area map guests could open from a QR code at the desk. Google My Maps showed <strong>21,027 map views</strong>. The map was published on <time datetime="2024-03-18">March 18, 2024</time>.</p>
 <p><a href="https://www.google.com/mymaps/viewer?mid=17XjarzRDZJN7gcNLzH8ycrlZjuLMBYg&amp;hl=en">Open the SunDestin Area Map</a></p>
-<h3>Keeping guests and owners informed</h3>
+</div>
+</section>
+<section class="case-block">
+<h3>Communicating with guests and owners</h3>
+<div class="case-block-content">
 <p>I sent weekly recap emails to condo owners, managed the HOA’s internal Facebook page, livestreamed HOA meetings, and produced a podcast connecting owners with our operations team. I kept owners informed about closures, reopening dates, construction delays, and the impact on rental revenue. The reservations team helped communicate schedule changes to guests.</p>
 <p>I updated guest listings as amenity closures changed.</p>
+</div>
+</section>
+<section class="case-block">
 <h3>Tracking the renovation schedule</h3>
+<div class="case-block-content">
 <p>I built an internal Gantt chart so our operations team could plan around construction closures and revised reopening dates.</p>
 <table class="phase-timeline">
   <caption>Renovation start milestones</caption>
@@ -59,16 +199,33 @@ article[id] > h2, .operations-grid article[id] > h3 {
     <tr><th scope="row">2</th><td>Work on the first side of the building</td><td><time datetime="2024-06">June 2024</time></td><td>115</td></tr>
   </tbody>
 </table>
-<h3>Setting reopening dates when construction slipped</h3>
+</div>
+</section>
+<section class="case-block">
+<h3>Managing reopening delays</h3>
+<div class="case-block-content">
 <p>The wrong doors had been ordered, digital locks weren’t configuring properly, and balcony work was behind schedule. After the contractor cleared a unit for reoccupancy, our team completed a full unit audit and a post-construction deep clean before releasing it for bookings. We built two additional weeks into the reopening schedule for that work.</p>
 <p>Owners expected units to start earning rental income as soon as construction ended. I explained the extra steps and shared revised dates with owners and guests who had already booked. Setting a realistic reopening date helped reduce disrupted stays and refunds.</p>
-<h3>Supporting extended-stay guests during closures</h3>
+</div>
+</section>
+<section class="case-block">
+<h3>Supporting extended-stay guests</h3>
+<div class="case-block-content">
 <p>With common areas, including the pools, restaurant, and lobby, closed off, our snowbird guests felt the disruption most. We increased the budget for on-property events, and I fielded questions and complaints directly at our annual snowbird kickoff. Guests appreciated the chance to raise their concerns in person.</p>
+</div>
+</section>
+<section class="case-block">
 <h3>Growing walk-in revenue</h3>
+<div class="case-block-content">
 <p>Front-office walk-in revenue grew 160% year over year after I restructured merchandising and expanded our Adopt a Guest amenity program.</p>
+</div>
+</section>
+<section class="case-block">
 <h3>Updating resort operations</h3>
+<div class="case-block-content">
 <p>I rewrote procedures for on-site and remote teams, digitized daily checklists, and introduced structured onboarding. I also rolled out digital keys, a centralized guest portal, and digital signage to support arrivals and share property updates.</p>
-
+</div>
+</section>
 </article>
 <section id="operations" class="operations" aria-labelledby="operations-title">
 <h2 id="operations-title" class="section-title">Operations case studies</h2>
